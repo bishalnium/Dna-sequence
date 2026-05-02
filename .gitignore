@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Large model files (too big for GitHub - use Git LFS or HuggingFace Hub)
+*.pt
+*.bin
+*.ckpt
+*.safetensors
+
+# Jupyter
+.ipynb_checkpoints/
