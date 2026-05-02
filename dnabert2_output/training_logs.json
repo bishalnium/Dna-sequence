@@ -1,0 +1,70 @@
+{
+  "config": {
+    "model_name": "zhihan1996/DNABERT-2-117M",
+    "num_labels": 3,
+    "label_map": [
+      "Human",
+      "Chimpanzee",
+      "Jaguar"
+    ],
+    "dataset_path": "dnabert_dataset.csv",
+    "output_dir": "dnabert2_output",
+    "kmer_k": 6,
+    "kmer_stride": 1,
+    "max_length": 256,
+    "batch_size": 4,
+    "accumulation_steps": 4,
+    "num_workers": 2,
+    "pin_memory": true,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "dropout": 0.2,
+    "label_smoothing": 0.1,
+    "class_weights": [
+      1.0,
+      1.3,
+      1.3
+    ],
+    "epochs": 6,
+    "warmup_ratio": 0.1,
+    "early_stopping_patience": 2,
+    "max_grad_norm": 1.0,
+    "test_size": 0.2,
+    "val_size_in_train": 0.1,
+    "random_state": 42,
+    "attention_samples": 12
+  },
+  "training_logs": {
+    "train_loss": [
+      0.867560213336974,
+      0.7236656643211106,
+      0.6777020948168672,
+      0.6467825238057124,
+      0.6226249063125363
+    ],
+    "val_loss": [
+      0.7327343856957224,
+      0.689190512365765,
+      0.6678351388043827,
+      0.7419156610634592,
+      0.691988022559219
+    ],
+    "val_accuracy": [
+      0.7397222222222222,
+      0.7613888888888889,
+      0.7825,
+      0.7425,
+      0.7708333333333334
+    ],
+    "val_macro_f1": [
+      0.7424782270090661,
+      0.7655902311108674,
+      0.7848401646704061,
+      0.7467719946828654,
+      0.7746268417591807
+    ],
+    "best_val_macro_f1": 0.7848401646704061,
+    "best_epoch": 3
+  },
+  "runtime_minutes": 75.05118765036265
+}

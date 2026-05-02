@@ -1,0 +1,23 @@
+{
+  "total_sequences": 45000,
+  "sequence_length": 150,
+  "sequences_per_class": {
+    "Chimpanzee": 15000,
+    "Human": 15000,
+    "Jaguar": 15000
+  },
+  "label_mapping": {
+    "Chimpanzee": 1,
+    "Human": 0,
+    "Jaguar": 2
+  },
+  "noise_percentage": 28.81,
+  "noise_fraction_setting": 0.3,
+  "substitution_rate_setting": 0.02,
+  "columns": [
+    "sequence",
+    "label",
+    "species",
+    "noise_flag"
+  ]
+}
