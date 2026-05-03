@@ -4,17 +4,17 @@
   "architectures": [
     "BertForSequenceClassification"
   ],
-  "attention_probs_dropout_prob": 0.2,
+  "attention_probs_dropout_prob": 0.15,
   "auto_map": {
     "AutoConfig": "zhihan1996/DNABERT-2-117M--configuration_bert.BertConfig",
     "AutoModel": "zhihan1996/DNABERT-2-117M--bert_layers.BertModel",
     "AutoModelForMaskedLM": "zhihan1996/DNABERT-2-117M--bert_layers.BertForMaskedLM",
     "AutoModelForSequenceClassification": "zhihan1996/DNABERT-2-117M--bert_layers.BertForSequenceClassification"
   },
-  "classifier_dropout": 0.2,
+  "classifier_dropout": 0.15,
   "gradient_checkpointing": false,
   "hidden_act": "gelu",
-  "hidden_dropout_prob": 0.2,
+  "hidden_dropout_prob": 0.15,
   "hidden_size": 768,
   "id2label": {
     "0": "LABEL_0",
@@ -34,7 +34,7 @@
   "num_hidden_layers": 12,
   "position_embedding_type": "absolute",
   "torch_dtype": "float32",
-  "transformers_version": "4.29.2",
+  "transformers_version": "4.38.2",
   "type_vocab_size": 2,
   "use_cache": false,
   "vocab_size": 4096
